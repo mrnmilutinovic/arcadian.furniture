@@ -281,9 +281,6 @@ export default async function InstagramLandingPage({ params }: Props) {
                         {t("specsStandard")}
                       </h3>
                     </div>
-                    <span className="font-serif text-4xl md:text-5xl text-white leading-none">
-                      {pricing("standardPrice")}
-                    </span>
                   </div>
                 </div>
               </div>
@@ -346,9 +343,6 @@ export default async function InstagramLandingPage({ params }: Props) {
                         {t("specsGrand")}
                       </h3>
                     </div>
-                    <span className="font-serif text-4xl md:text-5xl text-white leading-none">
-                      {pricing("grandPrice")}
-                    </span>
                   </div>
                 </div>
               </div>

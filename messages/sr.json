@@ -37,8 +37,8 @@
     "mobileAccessories": "Dodaci",
     "close": "Zatvori",
     "menu": "Meni",
-    "batchStatus": "Naručivanje otvoreno",
-    "pricing": "Cene"
+    "batchStatus": "Vraćamo se 2027.",
+    "pricing": "2027"
   },
   "footer": {
     "logoAlt": "Arcadian Logo",
@@ -48,8 +48,8 @@
     "join": "Prijava",
     "submitting": "...",
     "instagram": "Instagram",
-    "preOrder": "Naru\u010di",
-    "preOrderTooltip": "Naručivanje je otvoreno",
+    "preOrder": "Vraćamo se 2027.",
+    "preOrderTooltip": "Porudžbine za 2026. su zatvorene",
     "logsLink": "Logs",
     "blogLink": "Blog",
     "aboutLink": "O nama",
@@ -66,12 +66,10 @@
     "headline2": "zaslu\u017euju vi\u0161e",
     "headline3": "od stola za ručavanje",
     "limitedProduction": "Ručna izrada po narudžbini",
-    "batchOpening": "Naručivanje otvoreno",
-    "ctaText": "Naručite svoj i mi počinjemo sa izradom.",
+    "batchOpening": "Porudžbine za 2026. zatvorene",
+    "ctaText": "Porudžbine za 2026. su zatvorene. Vraćamo se 2027. sa novim modelima i još mnogo toga.",
     "productLabel": "The Standard",
-    "installmentPrice": "18.000 RSD/mes",
-    "installmentContext": "12 rata bez kamate · ili 224.000 RSD jednokratno",
-    "notifyMe": "Naručite"
+    "notifyMe": "Stižemo 2027."
   },
   "home": {
     "transformation": {
@@ -182,12 +180,6 @@
       "toppersBoxDesc": "Elegantno skladište za topere stola.",
       "comingSoonDescription": "Dodaci dizajnirani da se prikače na magnetnu šinu. Pun hrast, u skladu sa vašim stolom. Dostupni uz vaš sto."
     },
-    "stickyBar": {
-      "from": "od ",
-      "price": "18.000 RSD",
-      "perMonth": "/mes",
-      "reserve": "Naručite"
-    },
     "storiesSection": {
       "label": "Pri\u010de",
       "title": "Iz",
@@ -210,8 +202,8 @@
     },
     "cta": {
       "limitedProduction": "Ručna izrada po narudžbini",
-      "batchOpening": "Naručivanje otvoreno",
-      "ctaDescription": "Svaki Arcadian se izrađuje po narudžbini u našoj radionici u Srbiji. Naručite svoj danas i mi počinjemo sa izradom vašeg stola, uz otkrivanje misteriozne završne obrade.",
+      "batchOpening": "Porudžbine za 2026. zatvorene",
+      "ctaDescription": "Naša sezona za 2026. je završena. Vraćamo se 2027. sa novim modelima Arcadian stolova i dodatnim asortimanom proizvoda.",
       "emailPlaceholder": "UNESITE VA\u0160 EMAIL",
       "notifyMe": "Obavesti me",
       "submitting": "...",
@@ -226,7 +218,7 @@
     "breadcrumbAbout": "O nama",
     "title": "Porodi\u010dna",
     "titleAccent": "Pri\u010da",
-    "subtitle": "Nismo mogli da prona\u0111emo savr\u0161en sto za igre. Zato smo ga sami dizajnirali i prona\u0161li majstore koji dele na\u0161u opsesiju, biti precizan.",
+    "subtitle": "Nismo mogli da pronađemo savršen sto za igre. Zato smo ga sami dizajnirali i pronašli majstore koji dele našu opsesiju, biti precizan.",
     "storyLabel": "Na\u0161a pri\u010da",
     "storyTitle": "Ro\u0111eno iz ve\u010deri igara",
     "storyP1": "Po\u010delo je kao i ve\u0107ina opsesija: nevino. Jedan Catan ovde, jedan Ticket to Ride tamo. Pre nego \u0161to smo shvatili, na\u0161a kolekcija je narasla na stotine igara, a na\u0161 kuhinjski sto je jedva podnosio te\u017einu Gloomhaven kampanja koje su trajale mesecima.",
@@ -251,8 +243,8 @@
     "functionTitle": "Funkcionalnost",
     "functionDescription": "Dizajnirano od igra\u010da, za igra\u010de. Svaka funkcija postoji jer nam je bila potrebna za na\u0161im sopstvenim stolom.",
     "ctaTitle": "Pridružite se našem stolu",
-    "ctaDescription": "Naručivanje je otvoreno. Naručite svoj i povedite Arcadian sto na vaše večeri igara.",
-    "ctaButton": "Naru\u010dite svoj sto",
+    "ctaDescription": "Porudžbine za 2026. su zatvorene. Vraćamo se 2027. sa novim modelima stolova i dodatnim asortimanom proizvoda.",
+    "ctaButton": "Stižemo 2027.",
     "metaTitle": "O nama | Arcadian - Premijum stolovi za dru\u0161tvene igre",
     "metaDescription": "Upoznajte Nikolu i Janu, strastvene igra\u010de dru\u0161tvenih igara iza Arcadiana. Dizajnirali smo na\u0161 sto iz snova i na\u0161li majstore zanatlije u Srbiji da ga izgrade."
   },
@@ -266,11 +258,11 @@
     "stillHaveQuestionsSubtitle": "Obratite nam se direktno i odgovori\u0107emo vam.",
     "contactUs": "Kontaktirajte nas",
     "metaTitle": "\u010cesto postavljana pitanja | Arcadian stolovi za dru\u0161tvene igre",
-    "metaDescription": "Dobijte odgovore o Arcadian stolovima za dru\u0161tvene igre: cene, dimenzije, sklapanje, zavr\u0161ne obrade drveta, vault sistem, isporuka i vi\u0161e.",
+    "metaDescription": "Dobijte odgovore o Arcadian stolovima za društvene igre: dimenzije, sklapanje, završne obrade drveta, vault sistem, isporuka i više.",
     "questions": {
       "q1": {
-        "question": "Koliko ko\u0161ta Arcadian sto?",
-        "answer": "Standard počinje od 224.000 RSD, a Grand od 279.000 RSD. Cene su u RSD, a dostava se obračunava pri narudžbini."
+        "question": "Da li još mogu da poručim postojeće stolove?",
+        "answer": "Ne. Porudžbine za 2026. su zatvorene i postojeći Arcadian modeli više nisu u ponudi. Vraćamo se 2027. sa novom turom stolova i dodatnim asortimanom proizvoda — pratite nas na Instagramu i prvi saznajte."
       },
       "q2": {
         "question": "Koje su dostupne veli\u010dine?",
@@ -393,11 +385,11 @@
   },
   "pricing": {
     "label": "Cene",
-    "batchLabel": "Naručivanje otvoreno",
+    "batchLabel": "Porudžbine za 2026. zatvorene",
     "note": "Izrada po narudžbini · Ručno izrađen u Srbiji",
     "title": "Izaberite va\u0161",
     "titleAccent": "Arcadian.",
-    "subtitle": "Lansirne cene za svaki Arcadian. Pun hrast. Ručno izrađen u Srbiji. Isporučen na vaša vrata.",
+    "subtitle": "Pun hrast. Ručno izrađen u Srbiji. Isporučen na vaša vrata.",
     "standardName": "The Standard",
     "standardSeats": "Za 4 igra\u010da",
     "grandName": "The Grand",
@@ -405,7 +397,7 @@
     "closedSize": "Dimenzije stola",
     "playArea": "Povr\u0161ina za igru",
     "vaultDepth": "Dubina vault-a",
-    "reserveCta": "Naru\u010dite svoj sto",
+    "reserveCta": "Stižemo 2027.",
     "includedLabel": "Svaki sto uklju\u010duje",
     "included": {
       "frame": "Ram i noge od punog hrasta",
@@ -417,27 +409,12 @@
     },
     "craftLabel": "Proizvodnja",
     "craftValue": "Po narudžbini",
-    "finePrint": "Cene u RSD. Dostava se obračunava pri narudžbini.",
-    "standardPrice": "224.000 RSD",
-    "grandPrice": "279.000 RSD",
-    "installmentAmount3Standard": "74.000",
-    "installmentAmount6Standard": "37.000",
-    "installmentAmount12Standard": "18.000",
-    "installmentsLabel": "Plaćanje na rate",
-    "installmentsTitle": "Platite na rate",
-    "installmentsSubtitle": "bez kamata i bez skrivenih troškova",
-    "installmentsDescription": "Dostupno plaćanje na 3, 6 ili 12 mesečnih rata putem domaćih bankovnih kartica. Bez kamate za sve opcije.",
-    "installments3": "3 rate",
-    "installments6": "6 rata",
-    "installments12": "12 rata",
-    "installmentsFrom": "od",
-    "installmentsPerMonth": "/mes",
-    "installmentsNote": "Rate se obračunavaju bez kamate. Dostupno putem čekova građana, kreditnih i debitnih kartica."
+    "finePrint": "Postojeći modeli više nisu u ponudi · Novi stolovi stižu 2027."
   },
   "common": {
     "readStory": "\u010citaj pri\u010du \u2192",
-    "reserveYourSpot": "Naru\u010dite svoj sto",
-    "joinWaitlist": "Naru\u010dite sada",
+    "reserveYourSpot": "Stižemo 2027.",
+    "joinWaitlist": "Vraćamo se 2027.",
     "contactUs": "Kontaktirajte nas"
   },
   "languageSwitcher": {
@@ -529,13 +506,22 @@
     "errorRequired": "Molimo popunite sva polja i napravite izbor.",
     "errorEmail": "Molimo unesite validnu email adresu.",
     "errorGeneric": "Nešto je pošlo naopako. Pokušajte ponovo.",
-    "metaTitle": "Porudžbina | Arcadian - Premijum stolovi za društvene igre",
-    "metaDescription": "Naručite vaš Arcadian sto za društvene igre. Izaberite veličinu i završnu obradu, a mi ćemo vas kontaktirati da potvrdimo vašu narudžbinu."
+    "metaTitle": "Porudžbine za 2026. su zatvorene | Arcadian - Premium stolovi za društvene igre",
+    "metaDescription": "Porudžbine za 2026. godinu su zatvorene. Vraćamo se 2027. sa novim modelima stolova i dodatnim asortimanom proizvoda.",
+    "closedEyebrow": "Porudžbine za 2026. su zatvorene",
+    "closedTitle": "Vidimo se",
+    "closedTitleAccent": "2027.",
+    "closedSubtitle": "Naša proizvodna sezona za 2026. je završena i ove godine više ne primamo porudžbine. Vraćamo se 2027. sa novim modelima stolova i dodatnim asortimanom proizvoda.",
+    "closedComingTitle": "Šta nas čeka 2027.",
+    "closedComingModels": "Novi modeli Arcadian stolova, osmišljeni na osnovu svega što smo naučili ove sezone.",
+    "closedComingRange": "Dodatni asortiman proizvoda za vaše večeri igara i vaš dom.",
+    "closedThanks": "Hvala svima koji su ove godine uneli Arcadian sto u svoj dom. Pratite nas na Instagramu i prvi saznajte kada ponovo otvaramo porudžbine.",
+    "closedFollow": "Pratite nas na Instagramu"
   },
   "landingInstagram": {
     "heroHeadline": "Sto za društvene igre koji vaš dom zaslužuje",
     "heroSubheadline": "Ručno izrađen od punog evropskog hrasta. Trpezarijski sto danju, gejming vault noću.",
-    "heroCta": "Naručite danas",
+    "heroCta": "Stižemo 2027.",
     "transformTitle": "Dva stola u jednom",
     "transformDining": "Elegantan trpezarijski mod",
     "transformDiningDesc": "Toperi na mestu — prekrasan sto od punog hrasta. Vaši gosti neće ni posumnjati.",
@@ -553,14 +539,14 @@
     "specsGrandSize": "108 × 189 cm",
     "specsGrandVault": "89 × 170 cm površina za igru",
     "specsVaultDepth": "10 cm dubina vaulta",
-    "specsCta": "Naručite ovu veličinu",
+    "specsCta": "Stižemo 2027.",
     "foundersTitle": "Napravljeno od igrača, za igrače",
     "foundersText": "Mi smo Nikola i Jana. Kada nismo mogli da pronađemo sto za igre koji ispunjava naše standarde, dizajnirali smo sopstveni i pronašli majstore zanatlije koji dele našu opsesiju preciznošću.",
     "foundersCaption": "Nikola i Jana, Osnivači",
     "faqTitle": "Česta pitanja",
     "finalCtaHeadline": "Spremni kad ste i vi",
-    "finalCtaText": "Svaki Arcadian se ručno izrađuje po narudžbini u Srbiji, po lansirnim cenama. Zauzmite svoje mesto za stolom.",
-    "finalCtaCta": "Naručite vaš Arcadian",
+    "finalCtaText": "Porudžbine za 2026. su zatvorene. Vraćamo se 2027. sa novim modelima stolova i dodatnim asortimanom proizvoda.",
+    "finalCtaCta": "Stižemo 2027.",
     "footerTerms": "Uslovi korišćenja",
     "footerPrivacy": "Politika privatnosti"
   },
@@ -603,6 +589,6 @@
   },
   "metadata": {
     "title": "Arcadian | Premijum nameštaj za društvene igre",
-    "description": "Premijum stolovi za društvene igre koji se transformišu iz elegantne trpezarije u immersivno igranje. Ručno izrađeni od punog hrasta, modularni dodaci i udubljeni vault. Naručite sada — svaki sto se izrađuje po narudžbini."
+    "description": "Premijum stolovi za društvene igre koji se transformišu iz elegantne trpezarije u imerzivno igranje. Ručno izrađeni od punog hrasta, modularni dodaci i udubljeni vault. Porudžbine za 2026. su zatvorene — vraćamo se 2027. sa novim modelima."
   }
 }

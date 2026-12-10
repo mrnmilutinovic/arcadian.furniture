@@ -1,6 +1,7 @@
 "use server";
 
 import { Resend } from "resend";
+import { ORDERS_OPEN } from "@/lib/orders";
 import { getPostHogClient } from "@/lib/posthog-server";
 
 export interface OrderState {
@@ -25,6 +26,10 @@ export async function submitOrder(
   _prevState: OrderState,
   formData: FormData,
 ): Promise<OrderState> {
+  if (!ORDERS_OPEN) {
+    return { success: false, message: "closed" };
+  }
+
   const name = (formData.get("name") as string)?.trim();
   const email = (formData.get("email") as string)?.trim();
   const phone = (formData.get("phone") as string)?.trim();

@@ -73,13 +73,10 @@ export function Hero() {
                   </p>
                 </div>
 
-                {/* Price */}
+                {/* Status */}
                 <div className="relative z-10 mb-8 border-t border-white/10 pt-6">
-                  <p className="font-staatliches-baskerville text-4xl tracking-tight mb-2">
-                    {t("installmentPrice")}
-                  </p>
                   <p className="font-sans text-sm text-white/50">
-                    {t("installmentContext")}
+                    {t("ctaText")}
                   </p>
                 </div>
 
@@ -103,7 +100,7 @@ export function Hero() {
                       {t("limitedProduction")}
                     </p>
                     <p className="font-staatliches-baskerville text-lg tracking-tight leading-tight">
-                      {t("installmentPrice")}
+                      {t("batchOpening")}
                     </p>
                   </div>
                   <Link
@@ -114,9 +111,6 @@ export function Hero() {
                     {t("notifyMe")}
                   </Link>
                 </div>
-                <p className="font-sans text-[10px] text-white/40 mt-1.5">
-                  {t("installmentContext")}
-                </p>
               </div>
 
               {/* Bottom decorative element */}

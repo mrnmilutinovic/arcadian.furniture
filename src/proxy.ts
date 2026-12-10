@@ -63,7 +63,7 @@ function handleDashboardAuth(request: NextRequest): NextResponse {
   return NextResponse.next();
 }
 
-export default function middleware(request: NextRequest) {
+export default function proxy(request: NextRequest) {
   const host = request.headers.get("host") || "";
   const { pathname } = request.nextUrl;
 

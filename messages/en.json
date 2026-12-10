@@ -37,8 +37,8 @@
     "mobileAccessories": "Accessories",
     "close": "Close",
     "menu": "Menu",
-    "batchStatus": "Now Taking Orders",
-    "pricing": "Pricing"
+    "batchStatus": "Back in 2027",
+    "pricing": "2027"
   },
   "footer": {
     "logoAlt": "Arcadian Logo",
@@ -48,8 +48,8 @@
     "join": "Join",
     "submitting": "...",
     "instagram": "Instagram",
-    "preOrder": "Order Now",
-    "preOrderTooltip": "Orders are open",
+    "preOrder": "Back in 2027",
+    "preOrderTooltip": "Orders for 2026 are closed",
     "logsLink": "Logs",
     "blogLink": "Blog",
     "aboutLink": "About Us",
@@ -66,12 +66,10 @@
     "headline2": "deserve more",
     "headline3": "than a kitchen table",
     "limitedProduction": "Handcrafted to Order",
-    "batchOpening": "Now Taking Orders",
-    "ctaText": "Order yours and we'll start building it.",
+    "batchOpening": "2026 Orders Closed",
+    "ctaText": "Orders for 2026 are closed. We're back in 2027 with new models and more.",
     "productLabel": "The Standard",
-    "installmentPrice": "€160/mo",
-    "installmentContext": "12 months, 0% interest · or €1,920 one-time",
-    "notifyMe": "Order Now"
+    "notifyMe": "Coming in 2027"
   },
   "home": {
     "transformation": {
@@ -182,12 +180,6 @@
       "toppersBoxDesc": "Elegant storage for table toppers.",
       "comingSoonDescription": "Accessories designed to snap onto the magnetic rail. Solid oak, matching your table. Available alongside your table."
     },
-    "stickyBar": {
-      "from": "from ",
-      "price": "\u20ac160",
-      "perMonth": "/mo",
-      "reserve": "Reserve"
-    },
     "storiesSection": {
       "label": "Stories",
       "title": "From the",
@@ -210,8 +202,8 @@
     },
     "cta": {
       "limitedProduction": "Handcrafted to Order",
-      "batchOpening": "Now Taking Orders",
-      "ctaDescription": "Every Arcadian is built to order in our workshop in Serbia. Order yours today and we'll get to work on your table, mystery finish reveal included.",
+      "batchOpening": "2026 Orders Closed",
+      "ctaDescription": "Our 2026 season is complete. We'll be back in 2027 with new Arcadian table models and an expanded range of products.",
       "emailPlaceholder": "ENTER YOUR EMAIL",
       "notifyMe": "Get Notified",
       "submitting": "...",
@@ -251,8 +243,8 @@
     "functionTitle": "Function",
     "functionDescription": "Designed by gamers, for gamers. Every feature exists because we needed it at our own table.",
     "ctaTitle": "Join Our Table",
-    "ctaDescription": "Orders are open. Order yours and bring an Arcadian table to your game nights.",
-    "ctaButton": "Order Your Table",
+    "ctaDescription": "Orders for 2026 are closed. We'll be back in 2027 with new table models and an expanded product range.",
+    "ctaButton": "Coming in 2027",
     "metaTitle": "About Us | Arcadian - Premium Board Game Tables",
     "metaDescription": "Meet Nikola and Jana, the lifelong board gamers behind Arcadian. We designed our dream gaming table and partnered with master craftsmen in Serbia to build it."
   },
@@ -266,11 +258,11 @@
     "stillHaveQuestionsSubtitle": "Reach out to us directly and we'll get back to you.",
     "contactUs": "Contact Us",
     "metaTitle": "Frequently Asked Questions | Arcadian Board Game Tables",
-    "metaDescription": "Get answers about Arcadian board game tables: pricing, sizes, assembly, wood finishes, the vault system, shipping, and more.",
+    "metaDescription": "Get answers about Arcadian board game tables: sizes, assembly, wood finishes, the vault system, shipping, and more.",
     "questions": {
       "q1": {
-        "question": "How much does an Arcadian table cost?",
-        "answer": "The Standard starts at €1,920 and The Grand at €2,390. Prices are in EUR, with shipping calculated at checkout."
+        "question": "Can I still order the current tables?",
+        "answer": "No. Orders for 2026 are closed and the current Arcadian models are no longer available. We're back in 2027 with a new line of tables and an expanded product range — follow us on Instagram to hear first."
       },
       "q2": {
         "question": "What sizes are available?",
@@ -393,11 +385,11 @@
   },
   "pricing": {
     "label": "Pricing",
-    "batchLabel": "Now Taking Orders",
+    "batchLabel": "2026 Orders Closed",
     "note": "Made to order · Handcrafted in Serbia",
     "title": "Choose your",
     "titleAccent": "Arcadian.",
-    "subtitle": "Launch pricing on every Arcadian. Solid oak. Handcrafted in Serbia. Delivered to your door.",
+    "subtitle": "Solid oak. Handcrafted in Serbia. Delivered to your door.",
     "standardName": "The Standard",
     "standardSeats": "Seats 4",
     "grandName": "The Grand",
@@ -405,7 +397,7 @@
     "closedSize": "Closed Table Size",
     "playArea": "Play Area",
     "vaultDepth": "Vault Depth",
-    "reserveCta": "Order Your Table",
+    "reserveCta": "Coming in 2027",
     "includedLabel": "Every table includes",
     "included": {
       "frame": "Solid oak frame & legs",
@@ -417,17 +409,12 @@
     },
     "craftLabel": "Production",
     "craftValue": "Made to Order",
-    "finePrint": "Prices in EUR. Shipping calculated at checkout.",
-    "standardPrice": "\u20ac1,920",
-    "grandPrice": "\u20ac2,390",
-    "installmentAmount3Standard": "640",
-    "installmentAmount6Standard": "320",
-    "installmentAmount12Standard": "160"
+    "finePrint": "Current models are no longer available · New tables coming in 2027"
   },
   "common": {
     "readStory": "Read Story \u2192",
-    "reserveYourSpot": "Order Your Table",
-    "joinWaitlist": "Order Now",
+    "reserveYourSpot": "Coming in 2027",
+    "joinWaitlist": "Back in 2027",
     "contactUs": "Contact Us"
   },
   "languageSwitcher": {
@@ -506,13 +493,22 @@
     "errorRequired": "Please fill in all fields and make your selections.",
     "errorEmail": "Please enter a valid email address.",
     "errorGeneric": "Something went wrong. Please try again.",
-    "metaTitle": "Order | Arcadian - Premium Board Game Tables",
-    "metaDescription": "Order your Arcadian board game table. Choose your size and finish, and we'll be in touch to confirm your order."
+    "metaTitle": "Orders Closed for 2026 | Arcadian - Premium Board Game Tables",
+    "metaDescription": "Arcadian orders for 2026 are closed. We'll be back in 2027 with new table models and an expanded product range.",
+    "closedEyebrow": "Orders closed for 2026",
+    "closedTitle": "See You in",
+    "closedTitleAccent": "2027",
+    "closedSubtitle": "Our 2026 production season is complete and we're no longer taking orders this year. We'll be back in 2027 with new table models and an expanded range of products.",
+    "closedComingTitle": "What's coming in 2027",
+    "closedComingModels": "New Arcadian table models, designed around everything we learned this season.",
+    "closedComingRange": "An expanded product range for your game nights and your home.",
+    "closedThanks": "Thank you to everyone who brought an Arcadian table home this year. Follow us on Instagram to be the first to hear when orders reopen.",
+    "closedFollow": "Follow on Instagram"
   },
   "landingInstagram": {
     "heroHeadline": "The board game table your home deserves",
     "heroSubheadline": "Handcrafted from solid European oak. Dining table by day, gaming vault by night.",
-    "heroCta": "Order Yours Today",
+    "heroCta": "Coming in 2027",
     "transformTitle": "Two tables in one",
     "transformDining": "Elegant dining mode",
     "transformDiningDesc": "Toppers on — a beautiful solid oak dining table. Your guests will never suspect a thing.",
@@ -530,14 +526,14 @@
     "specsGrandSize": "108 × 189 cm",
     "specsGrandVault": "89 × 170 cm play area",
     "specsVaultDepth": "10 cm vault depth",
-    "specsCta": "Order This Size",
+    "specsCta": "Coming in 2027",
     "foundersTitle": "Made by gamers, for gamers",
     "foundersText": "We're Nikola and Jana — a husband-and-wife team from Serbia. When we couldn't find a gaming table that met our standards, we designed our own and found master craftsmen who share our obsession with precision.",
     "foundersCaption": "Nikola & Jana, Founders",
     "faqTitle": "Common questions",
     "finalCtaHeadline": "Ready when you are",
-    "finalCtaText": "Every Arcadian is handcrafted to order in Serbia at launch pricing. Take your seat at the table.",
-    "finalCtaCta": "Order Your Arcadian",
+    "finalCtaText": "Orders for 2026 are closed. We'll be back in 2027 with new table models and an expanded product range.",
+    "finalCtaCta": "Coming in 2027",
     "footerTerms": "Terms & Conditions",
     "footerPrivacy": "Privacy Policy"
   },
@@ -580,6 +576,6 @@
   },
   "metadata": {
     "title": "Arcadian | Elevated Board Game Furniture",
-    "description": "Premium board game tables that transform from elegant dining to immersive gaming. Handcrafted with solid oak, modular accessories, and a recessed vault. Order now — every table is handcrafted to order."
+    "description": "Premium board game tables that transform from elegant dining to immersive gaming. Handcrafted with solid oak, modular accessories, and a recessed vault. Orders for 2026 are closed — back in 2027 with new models."
   }
 }

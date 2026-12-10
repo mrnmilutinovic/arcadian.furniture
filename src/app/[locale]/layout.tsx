@@ -8,6 +8,7 @@ import {
   setRequestLocale,
 } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { ORDERS_OPEN } from "@/lib/orders";
 import { GamesconBanner } from "../components/GamesconBanner";
 import { GAMESCON_END } from "../components/gamescon";
 import { Header } from "../components/Header";
@@ -37,7 +38,7 @@ const organizationSchema = {
 
 const baseUrl = "https://www.arcadiantables.com";
 
-const getProductSchemaStandard = (locale: string) => ({
+const getProductSchemaStandard = () => ({
   "@context": "https://schema.org",
   "@type": "Product",
   name: "Arcadian Standard - Board Game Table",
@@ -105,16 +106,6 @@ const getProductSchemaStandard = (locale: string) => ({
       color: "Walnut Tones",
     },
   ],
-  offers: {
-    "@type": "Offer",
-    availability: "https://schema.org/PreOrder",
-    availabilityStarts: "2026-03-01",
-    priceValidUntil: "2026-04-30",
-    price: locale === "sr" ? "224000" : "1920",
-    priceCurrency: locale === "sr" ? "RSD" : "EUR",
-    url: baseUrl,
-    seller: { "@type": "Organization", name: "Arcadian" },
-  },
   isRelatedTo: {
     "@type": "Product",
     name: "Arcadian Grand - Board Game Table",
@@ -122,7 +113,7 @@ const getProductSchemaStandard = (locale: string) => ({
   },
 });
 
-const getProductSchemaGrand = (locale: string) => ({
+const getProductSchemaGrand = () => ({
   "@context": "https://schema.org",
   "@type": "Product",
   name: "Arcadian Grand - Board Game Table",
@@ -195,16 +186,6 @@ const getProductSchemaGrand = (locale: string) => ({
       color: "Walnut Tones",
     },
   ],
-  offers: {
-    "@type": "Offer",
-    availability: "https://schema.org/PreOrder",
-    availabilityStarts: "2026-03-01",
-    priceValidUntil: "2026-04-30",
-    price: locale === "sr" ? "279000" : "2390",
-    priceCurrency: locale === "sr" ? "RSD" : "EUR",
-    url: baseUrl,
-    seller: { "@type": "Organization", name: "Arcadian" },
-  },
   isRelatedTo: {
     "@type": "Product",
     name: "Arcadian Standard - Board Game Table",
@@ -277,7 +258,11 @@ export default async function LocaleLayout({ children, params }: Props) {
   const pathname = headersList.get("x-pathname") ?? "";
   const isLandingPage = pathname.includes("/lp/");
 
-  const messages = await getMessages();
+  const allMessages = await getMessages();
+  // The order form (the only client user of `order` messages) isn't rendered
+  // while orders are closed, so keep its old prices out of the client payload.
+  const { order: _order, ...closedMessages } = allMessages;
+  const messages = ORDERS_OPEN ? allMessages : closedMessages;
 
   return (
     <>
@@ -290,13 +275,13 @@ export default async function LocaleLayout({ children, params }: Props) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getProductSchemaStandard(locale)),
+          __html: JSON.stringify(getProductSchemaStandard()),
         }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getProductSchemaGrand(locale)),
+          __html: JSON.stringify(getProductSchemaGrand()),
         }}
       />
       <NextIntlClientProvider messages={messages}>
